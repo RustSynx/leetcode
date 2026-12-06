@@ -1,0 +1,1 @@
+add_executable(solution_2097 2097.cpp)
