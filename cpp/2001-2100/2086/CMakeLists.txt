@@ -1,0 +1,1 @@
+add_executable(solution_2086 2086.cpp)
